@@ -1,4 +1,4 @@
-# 🥗 Obesity Level Classification (Multi-Class Machine Learning)
+# 🥗 Obesity Risk Detection (Multi-Class Machine Learning)
 
 ![Project Banner](assets/obesity-banner.png)
 
